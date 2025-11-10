@@ -1,0 +1,8 @@
+streamlit
+spacy==3.5.1
+pymupdf==1.22.3
+nltk
+pandas
+matplotlib
+vaderSentiment
+sumy # Added sumy
